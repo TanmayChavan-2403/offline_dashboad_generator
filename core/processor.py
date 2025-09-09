@@ -226,7 +226,7 @@ class Processor:
             "type": element_type,
             "title": f"{cat_header} vs {val_header}",
             "x_axis": list(data.keys()),
-            "x_axis_tit[list()]le": cat_header,
+            "x_axis_title": cat_header,
             "y_axis": list(data.values()),
             "y_axis_title": val_header
         }
